@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#FFE5EC,#F3E8FF,#E0F7FA);
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.card{
+    width:420px;
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.card h1{
+    color:#e91e63;
+    font-size:42px;
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:8px;
+    position:static;
+    transform:none;
+    letter-spacing:1px;
+}
+
+.card p{
+    color:#666;
+    font-size:17px;
+    margin-bottom:25px;
+}
+
+.card input{
+    width:100%;
+    padding:15px;
+    margin-bottom:18px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    color:#222;
+    background:#fff;
+    transition:0.3s;
+}
+
+.card input::placeholder{
+    color:#777;
+}
+
+.card input:focus{
+    border-color:#e91e63;
+    box-shadow:0 0 8px rgba(233,30,99,0.3);
+}
+
+.card button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(to right,#ff4b91,#9c27b0);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card button:hover{
+    transform:translateY(-2px);
+}
+
+.table-box{
+    width:750px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.table-box h2{
+    text-align:center;
+    color:#e91e63;
+    margin-bottom:20px;
+    font-size:34px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#e91e63;
+    color:white;
+    padding:15px;
+    font-size:18px;
+}
+
+table td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+    color:#222;
+    font-size:17px;
+    font-weight:600;
+}
+
+table tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+table tr:hover{
+    background:#ffe4ef;
+}
+
+@media(max-width:768px){
+
+.card{
+    width:95%;
+}
+
+.table-box{
+    width:95%;
+    overflow-x:auto;
+}
+
+table{
+    min-width:600px;
+}
+
+}
